@@ -1,0 +1,2527 @@
+{
+ "format": "segacode-inputs/1",
+ "frames": 6000,
+ "note": "round 6 through the options cheat (controller 2 holds A+B+C+Right on entering Options; ROUND NO. is the 4th item), then pseudo-random brawl, seed 26",
+ "events": [
+  {
+   "frame": 400,
+   "port": 0,
+   "button": "START",
+   "pressed": true
+  },
+  {
+   "frame": 404,
+   "port": 0,
+   "button": "START",
+   "pressed": false
+  },
+  {
+   "frame": 520,
+   "port": 0,
+   "button": "START",
+   "pressed": true
+  },
+  {
+   "frame": 524,
+   "port": 0,
+   "button": "START",
+   "pressed": false
+  },
+  {
+   "frame": 600,
+   "port": 0,
+   "button": "DOWN",
+   "pressed": true
+  },
+  {
+   "frame": 604,
+   "port": 0,
+   "button": "DOWN",
+   "pressed": false
+  },
+  {
+   "frame": 640,
+   "port": 0,
+   "button": "DOWN",
+   "pressed": true
+  },
+  {
+   "frame": 640,
+   "port": 1,
+   "button": "A",
+   "pressed": true
+  },
+  {
+   "frame": 640,
+   "port": 1,
+   "button": "B",
+   "pressed": true
+  },
+  {
+   "frame": 640,
+   "port": 1,
+   "button": "RIGHT",
+   "pressed": true
+  },
+  {
+   "frame": 640,
+   "port": 1,
+   "button": "Y",
+   "pressed": true
+  },
+  {
+   "frame": 644,
+   "port": 0,
+   "button": "DOWN",
+   "pressed": false
+  },
+  {
+   "frame": 700,
+   "port": 0,
+   "button": "START",
+   "pressed": true
+  },
+  {
+   "frame": 704,
+   "port": 0,
+   "button": "START",
+   "pressed": false
+  },
+  {
+   "frame": 800,
+   "port": 1,
+   "button": "A",
+   "pressed": false
+  },
+  {
+   "frame": 800,
+   "port": 1,
+   "button": "B",
+   "pressed": false
+  },
+  {
+   "frame": 800,
+   "port": 1,
+   "button": "RIGHT",
+   "pressed": false
+  },
+  {
+   "frame": 800,
+   "port": 1,
+   "button": "Y",
+   "pressed": false
+  },
+  {
+   "frame": 900,
+   "port": 0,
+   "button": "DOWN",
+   "pressed": true
+  },
+  {
+   "frame": 904,
+   "port": 0,
+   "button": "DOWN",
+   "pressed": false
+  },
+  {
+   "frame": 930,
+   "port": 0,
+   "button": "DOWN",
+   "pressed": true
+  },
+  {
+   "frame": 934,
+   "port": 0,
+   "button": "DOWN",
+   "pressed": false
+  },
+  {
+   "frame": 960,
+   "port": 0,
+   "button": "DOWN",
+   "pressed": true
+  },
+  {
+   "frame": 964,
+   "port": 0,
+   "button": "DOWN",
+   "pressed": false
+  },
+  {
+   "frame": 990,
+   "port": 0,
+   "button": "DOWN",
+   "pressed": true
+  },
+  {
+   "frame": 994,
+   "port": 0,
+   "button": "DOWN",
+   "pressed": false
+  },
+  {
+   "frame": 1050,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": true
+  },
+  {
+   "frame": 1054,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": false
+  },
+  {
+   "frame": 1070,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": true
+  },
+  {
+   "frame": 1074,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": false
+  },
+  {
+   "frame": 1090,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": true
+  },
+  {
+   "frame": 1094,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": false
+  },
+  {
+   "frame": 1110,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": true
+  },
+  {
+   "frame": 1114,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": false
+  },
+  {
+   "frame": 1130,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": true
+  },
+  {
+   "frame": 1134,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": false
+  },
+  {
+   "frame": 1250,
+   "port": 0,
+   "button": "DOWN",
+   "pressed": true
+  },
+  {
+   "frame": 1254,
+   "port": 0,
+   "button": "DOWN",
+   "pressed": false
+  },
+  {
+   "frame": 1300,
+   "port": 0,
+   "button": "START",
+   "pressed": true
+  },
+  {
+   "frame": 1304,
+   "port": 0,
+   "button": "START",
+   "pressed": false
+  },
+  {
+   "frame": 1500,
+   "port": 0,
+   "button": "START",
+   "pressed": true
+  },
+  {
+   "frame": 1504,
+   "port": 0,
+   "button": "START",
+   "pressed": false
+  },
+  {
+   "frame": 1600,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": true
+  },
+  {
+   "frame": 1604,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": false
+  },
+  {
+   "frame": 1660,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": true
+  },
+  {
+   "frame": 1664,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": false
+  },
+  {
+   "frame": 1720,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": true
+  },
+  {
+   "frame": 1724,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": false
+  },
+  {
+   "frame": 1780,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": true
+  },
+  {
+   "frame": 1784,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": false
+  },
+  {
+   "frame": 1840,
+   "port": 0,
+   "button": "START",
+   "pressed": true
+  },
+  {
+   "frame": 1840,
+   "port": 1,
+   "button": "START",
+   "pressed": true
+  },
+  {
+   "frame": 1844,
+   "port": 0,
+   "button": "START",
+   "pressed": false
+  },
+  {
+   "frame": 1844,
+   "port": 1,
+   "button": "START",
+   "pressed": false
+  },
+  {
+   "frame": 2000,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": true
+  },
+  {
+   "frame": 2041,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": false
+  },
+  {
+   "frame": 2072,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": true
+  },
+  {
+   "frame": 2096,
+   "port": 0,
+   "button": "LEFT",
+   "pressed": true
+  },
+  {
+   "frame": 2098,
+   "port": 0,
+   "button": "B",
+   "pressed": true
+  },
+  {
+   "frame": 2100,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": false
+  },
+  {
+   "frame": 2101,
+   "port": 0,
+   "button": "B",
+   "pressed": false
+  },
+  {
+   "frame": 2118,
+   "port": 0,
+   "button": "LEFT",
+   "pressed": false
+  },
+  {
+   "frame": 2146,
+   "port": 0,
+   "button": "B",
+   "pressed": true
+  },
+  {
+   "frame": 2149,
+   "port": 0,
+   "button": "B",
+   "pressed": false
+  },
+  {
+   "frame": 2152,
+   "port": 0,
+   "button": "Y",
+   "pressed": true
+  },
+  {
+   "frame": 2155,
+   "port": 0,
+   "button": "Y",
+   "pressed": false
+  },
+  {
+   "frame": 2168,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": true
+  },
+  {
+   "frame": 2216,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": true
+  },
+  {
+   "frame": 2220,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": false
+  },
+  {
+   "frame": 2247,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": false
+  },
+  {
+   "frame": 2264,
+   "port": 0,
+   "button": "UP",
+   "pressed": true
+  },
+  {
+   "frame": 2266,
+   "port": 0,
+   "button": "B",
+   "pressed": true
+  },
+  {
+   "frame": 2269,
+   "port": 0,
+   "button": "B",
+   "pressed": false
+  },
+  {
+   "frame": 2280,
+   "port": 0,
+   "button": "UP",
+   "pressed": false
+  },
+  {
+   "frame": 2294,
+   "port": 0,
+   "button": "A",
+   "pressed": true
+  },
+  {
+   "frame": 2297,
+   "port": 0,
+   "button": "A",
+   "pressed": false
+  },
+  {
+   "frame": 2300,
+   "port": 0,
+   "button": "B",
+   "pressed": true
+  },
+  {
+   "frame": 2303,
+   "port": 0,
+   "button": "B",
+   "pressed": false
+  },
+  {
+   "frame": 2312,
+   "port": 0,
+   "button": "DOWN",
+   "pressed": true
+  },
+  {
+   "frame": 2330,
+   "port": 0,
+   "button": "DOWN",
+   "pressed": false
+  },
+  {
+   "frame": 2336,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": true
+  },
+  {
+   "frame": 2360,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": true
+  },
+  {
+   "frame": 2369,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": false
+  },
+  {
+   "frame": 2384,
+   "port": 0,
+   "button": "UP",
+   "pressed": true
+  },
+  {
+   "frame": 2390,
+   "port": 0,
+   "button": "A",
+   "pressed": true
+  },
+  {
+   "frame": 2393,
+   "port": 0,
+   "button": "A",
+   "pressed": false
+  },
+  {
+   "frame": 2395,
+   "port": 0,
+   "button": "UP",
+   "pressed": false
+  },
+  {
+   "frame": 2396,
+   "port": 0,
+   "button": "B",
+   "pressed": true
+  },
+  {
+   "frame": 2396,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": false
+  },
+  {
+   "frame": 2399,
+   "port": 0,
+   "button": "B",
+   "pressed": false
+  },
+  {
+   "frame": 2408,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": true
+  },
+  {
+   "frame": 2432,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": true
+  },
+  {
+   "frame": 2442,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": false
+  },
+  {
+   "frame": 2456,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": true
+  },
+  {
+   "frame": 2458,
+   "port": 0,
+   "button": "B",
+   "pressed": true
+  },
+  {
+   "frame": 2461,
+   "port": 0,
+   "button": "B",
+   "pressed": false
+  },
+  {
+   "frame": 2462,
+   "port": 0,
+   "button": "A",
+   "pressed": true
+  },
+  {
+   "frame": 2465,
+   "port": 0,
+   "button": "A",
+   "pressed": false
+  },
+  {
+   "frame": 2468,
+   "port": 0,
+   "button": "B",
+   "pressed": true
+  },
+  {
+   "frame": 2471,
+   "port": 0,
+   "button": "B",
+   "pressed": false
+  },
+  {
+   "frame": 2486,
+   "port": 0,
+   "button": "A",
+   "pressed": true
+  },
+  {
+   "frame": 2489,
+   "port": 0,
+   "button": "A",
+   "pressed": false
+  },
+  {
+   "frame": 2489,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": false
+  },
+  {
+   "frame": 2492,
+   "port": 0,
+   "button": "B",
+   "pressed": true
+  },
+  {
+   "frame": 2495,
+   "port": 0,
+   "button": "B",
+   "pressed": false
+  },
+  {
+   "frame": 2504,
+   "port": 0,
+   "button": "DOWN",
+   "pressed": true
+  },
+  {
+   "frame": 2508,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": false
+  },
+  {
+   "frame": 2528,
+   "port": 0,
+   "button": "DOWN",
+   "pressed": false
+  },
+  {
+   "frame": 2528,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": true
+  },
+  {
+   "frame": 2530,
+   "port": 0,
+   "button": "B",
+   "pressed": true
+  },
+  {
+   "frame": 2533,
+   "port": 0,
+   "button": "B",
+   "pressed": false
+  },
+  {
+   "frame": 2561,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": false
+  },
+  {
+   "frame": 2576,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": true
+  },
+  {
+   "frame": 2600,
+   "port": 0,
+   "button": "DOWN",
+   "pressed": true
+  },
+  {
+   "frame": 2614,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": false
+  },
+  {
+   "frame": 2623,
+   "port": 0,
+   "button": "DOWN",
+   "pressed": false
+  },
+  {
+   "frame": 2630,
+   "port": 0,
+   "button": "A",
+   "pressed": true
+  },
+  {
+   "frame": 2633,
+   "port": 0,
+   "button": "A",
+   "pressed": false
+  },
+  {
+   "frame": 2636,
+   "port": 0,
+   "button": "B",
+   "pressed": true
+  },
+  {
+   "frame": 2639,
+   "port": 0,
+   "button": "B",
+   "pressed": false
+  },
+  {
+   "frame": 2672,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": true
+  },
+  {
+   "frame": 2698,
+   "port": 0,
+   "button": "B",
+   "pressed": true
+  },
+  {
+   "frame": 2701,
+   "port": 0,
+   "button": "B",
+   "pressed": false
+  },
+  {
+   "frame": 2718,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": false
+  },
+  {
+   "frame": 2720,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": true
+  },
+  {
+   "frame": 2722,
+   "port": 0,
+   "button": "B",
+   "pressed": true
+  },
+  {
+   "frame": 2725,
+   "port": 0,
+   "button": "B",
+   "pressed": false
+  },
+  {
+   "frame": 2744,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": true
+  },
+  {
+   "frame": 2760,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": false
+  },
+  {
+   "frame": 2768,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": true
+  },
+  {
+   "frame": 2778,
+   "port": 0,
+   "button": "START",
+   "pressed": true
+  },
+  {
+   "frame": 2781,
+   "port": 0,
+   "button": "START",
+   "pressed": false
+  },
+  {
+   "frame": 2789,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": false
+  },
+  {
+   "frame": 2791,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": false
+  },
+  {
+   "frame": 2794,
+   "port": 0,
+   "button": "B",
+   "pressed": true
+  },
+  {
+   "frame": 2797,
+   "port": 0,
+   "button": "B",
+   "pressed": false
+  },
+  {
+   "frame": 2808,
+   "port": 0,
+   "button": "START",
+   "pressed": true
+  },
+  {
+   "frame": 2811,
+   "port": 0,
+   "button": "START",
+   "pressed": false
+  },
+  {
+   "frame": 2864,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": true
+  },
+  {
+   "frame": 2866,
+   "port": 0,
+   "button": "B",
+   "pressed": true
+  },
+  {
+   "frame": 2869,
+   "port": 0,
+   "button": "B",
+   "pressed": false
+  },
+  {
+   "frame": 2870,
+   "port": 0,
+   "button": "A",
+   "pressed": true
+  },
+  {
+   "frame": 2873,
+   "port": 0,
+   "button": "A",
+   "pressed": false
+  },
+  {
+   "frame": 2876,
+   "port": 0,
+   "button": "B",
+   "pressed": true
+  },
+  {
+   "frame": 2879,
+   "port": 0,
+   "button": "B",
+   "pressed": false
+  },
+  {
+   "frame": 2884,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": false
+  },
+  {
+   "frame": 2890,
+   "port": 0,
+   "button": "B",
+   "pressed": true
+  },
+  {
+   "frame": 2893,
+   "port": 0,
+   "button": "B",
+   "pressed": false
+  },
+  {
+   "frame": 2912,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": true
+  },
+  {
+   "frame": 2914,
+   "port": 0,
+   "button": "B",
+   "pressed": true
+  },
+  {
+   "frame": 2917,
+   "port": 0,
+   "button": "B",
+   "pressed": false
+  },
+  {
+   "frame": 2936,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": true
+  },
+  {
+   "frame": 2960,
+   "port": 0,
+   "button": "DOWN",
+   "pressed": true
+  },
+  {
+   "frame": 2970,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": false
+  },
+  {
+   "frame": 2984,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": true
+  },
+  {
+   "frame": 2989,
+   "port": 0,
+   "button": "DOWN",
+   "pressed": false
+  },
+  {
+   "frame": 2993,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": false
+  },
+  {
+   "frame": 3009,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": false
+  },
+  {
+   "frame": 3014,
+   "port": 0,
+   "button": "A",
+   "pressed": true
+  },
+  {
+   "frame": 3017,
+   "port": 0,
+   "button": "A",
+   "pressed": false
+  },
+  {
+   "frame": 3020,
+   "port": 0,
+   "button": "B",
+   "pressed": true
+  },
+  {
+   "frame": 3023,
+   "port": 0,
+   "button": "B",
+   "pressed": false
+  },
+  {
+   "frame": 3034,
+   "port": 0,
+   "button": "B",
+   "pressed": true
+  },
+  {
+   "frame": 3037,
+   "port": 0,
+   "button": "B",
+   "pressed": false
+  },
+  {
+   "frame": 3056,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": true
+  },
+  {
+   "frame": 3064,
+   "port": 0,
+   "button": "Y",
+   "pressed": true
+  },
+  {
+   "frame": 3067,
+   "port": 0,
+   "button": "Y",
+   "pressed": false
+  },
+  {
+   "frame": 3080,
+   "port": 0,
+   "button": "UP",
+   "pressed": true
+  },
+  {
+   "frame": 3097,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": false
+  },
+  {
+   "frame": 3108,
+   "port": 0,
+   "button": "UP",
+   "pressed": false
+  },
+  {
+   "frame": 3128,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": true
+  },
+  {
+   "frame": 3130,
+   "port": 0,
+   "button": "B",
+   "pressed": true
+  },
+  {
+   "frame": 3133,
+   "port": 0,
+   "button": "B",
+   "pressed": false
+  },
+  {
+   "frame": 3152,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": true
+  },
+  {
+   "frame": 3154,
+   "port": 0,
+   "button": "B",
+   "pressed": true
+  },
+  {
+   "frame": 3157,
+   "port": 0,
+   "button": "B",
+   "pressed": false
+  },
+  {
+   "frame": 3180,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": false
+  },
+  {
+   "frame": 3198,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": false
+  },
+  {
+   "frame": 3226,
+   "port": 0,
+   "button": "B",
+   "pressed": true
+  },
+  {
+   "frame": 3229,
+   "port": 0,
+   "button": "B",
+   "pressed": false
+  },
+  {
+   "frame": 3272,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": true
+  },
+  {
+   "frame": 3296,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": true
+  },
+  {
+   "frame": 3316,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": false
+  },
+  {
+   "frame": 3320,
+   "port": 0,
+   "button": "LEFT",
+   "pressed": true
+  },
+  {
+   "frame": 3334,
+   "port": 0,
+   "button": "LEFT",
+   "pressed": false
+  },
+  {
+   "frame": 3335,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": false
+  },
+  {
+   "frame": 3344,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": true
+  },
+  {
+   "frame": 3370,
+   "port": 0,
+   "button": "B",
+   "pressed": true
+  },
+  {
+   "frame": 3373,
+   "port": 0,
+   "button": "B",
+   "pressed": false
+  },
+  {
+   "frame": 3392,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": true
+  },
+  {
+   "frame": 3394,
+   "port": 0,
+   "button": "B",
+   "pressed": true
+  },
+  {
+   "frame": 3397,
+   "port": 0,
+   "button": "B",
+   "pressed": false
+  },
+  {
+   "frame": 3397,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": false
+  },
+  {
+   "frame": 3416,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": true
+  },
+  {
+   "frame": 3418,
+   "port": 0,
+   "button": "B",
+   "pressed": true
+  },
+  {
+   "frame": 3421,
+   "port": 0,
+   "button": "B",
+   "pressed": false
+  },
+  {
+   "frame": 3431,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": false
+  },
+  {
+   "frame": 3442,
+   "port": 0,
+   "button": "B",
+   "pressed": true
+  },
+  {
+   "frame": 3445,
+   "port": 0,
+   "button": "B",
+   "pressed": false
+  },
+  {
+   "frame": 3464,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": true
+  },
+  {
+   "frame": 3466,
+   "port": 0,
+   "button": "B",
+   "pressed": true
+  },
+  {
+   "frame": 3468,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": false
+  },
+  {
+   "frame": 3469,
+   "port": 0,
+   "button": "B",
+   "pressed": false
+  },
+  {
+   "frame": 3497,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": false
+  },
+  {
+   "frame": 3536,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": true
+  },
+  {
+   "frame": 3560,
+   "port": 0,
+   "button": "DOWN",
+   "pressed": true
+  },
+  {
+   "frame": 3562,
+   "port": 0,
+   "button": "B",
+   "pressed": true
+  },
+  {
+   "frame": 3564,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": false
+  },
+  {
+   "frame": 3565,
+   "port": 0,
+   "button": "B",
+   "pressed": false
+  },
+  {
+   "frame": 3583,
+   "port": 0,
+   "button": "DOWN",
+   "pressed": false
+  },
+  {
+   "frame": 3614,
+   "port": 0,
+   "button": "A",
+   "pressed": true
+  },
+  {
+   "frame": 3617,
+   "port": 0,
+   "button": "A",
+   "pressed": false
+  },
+  {
+   "frame": 3620,
+   "port": 0,
+   "button": "B",
+   "pressed": true
+  },
+  {
+   "frame": 3623,
+   "port": 0,
+   "button": "B",
+   "pressed": false
+  },
+  {
+   "frame": 3656,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": true
+  },
+  {
+   "frame": 3658,
+   "port": 0,
+   "button": "B",
+   "pressed": true
+  },
+  {
+   "frame": 3661,
+   "port": 0,
+   "button": "B",
+   "pressed": false
+  },
+  {
+   "frame": 3680,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": true
+  },
+  {
+   "frame": 3686,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": false
+  },
+  {
+   "frame": 3704,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": true
+  },
+  {
+   "frame": 3706,
+   "port": 0,
+   "button": "B",
+   "pressed": true
+  },
+  {
+   "frame": 3709,
+   "port": 0,
+   "button": "B",
+   "pressed": false
+  },
+  {
+   "frame": 3712,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": false
+  },
+  {
+   "frame": 3726,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": false
+  },
+  {
+   "frame": 3758,
+   "port": 0,
+   "button": "A",
+   "pressed": true
+  },
+  {
+   "frame": 3761,
+   "port": 0,
+   "button": "A",
+   "pressed": false
+  },
+  {
+   "frame": 3764,
+   "port": 0,
+   "button": "B",
+   "pressed": true
+  },
+  {
+   "frame": 3767,
+   "port": 0,
+   "button": "B",
+   "pressed": false
+  },
+  {
+   "frame": 3776,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": true
+  },
+  {
+   "frame": 3820,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": false
+  },
+  {
+   "frame": 3848,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": true
+  },
+  {
+   "frame": 3870,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": false
+  },
+  {
+   "frame": 3872,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": true
+  },
+  {
+   "frame": 3896,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": true
+  },
+  {
+   "frame": 3898,
+   "port": 0,
+   "button": "B",
+   "pressed": true
+  },
+  {
+   "frame": 3901,
+   "port": 0,
+   "button": "B",
+   "pressed": false
+  },
+  {
+   "frame": 3906,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": false
+  },
+  {
+   "frame": 3922,
+   "port": 0,
+   "button": "B",
+   "pressed": true
+  },
+  {
+   "frame": 3925,
+   "port": 0,
+   "button": "B",
+   "pressed": false
+  },
+  {
+   "frame": 3955,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": false
+  },
+  {
+   "frame": 3968,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": true
+  },
+  {
+   "frame": 3970,
+   "port": 0,
+   "button": "B",
+   "pressed": true
+  },
+  {
+   "frame": 3973,
+   "port": 0,
+   "button": "B",
+   "pressed": false
+  },
+  {
+   "frame": 3974,
+   "port": 0,
+   "button": "A",
+   "pressed": true
+  },
+  {
+   "frame": 3977,
+   "port": 0,
+   "button": "A",
+   "pressed": false
+  },
+  {
+   "frame": 3980,
+   "port": 0,
+   "button": "B",
+   "pressed": true
+  },
+  {
+   "frame": 3983,
+   "port": 0,
+   "button": "B",
+   "pressed": false
+  },
+  {
+   "frame": 3992,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": true
+  },
+  {
+   "frame": 4017,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": false
+  },
+  {
+   "frame": 4031,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": false
+  },
+  {
+   "frame": 4064,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": true
+  },
+  {
+   "frame": 4084,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": false
+  },
+  {
+   "frame": 4088,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": true
+  },
+  {
+   "frame": 4090,
+   "port": 0,
+   "button": "B",
+   "pressed": true
+  },
+  {
+   "frame": 4093,
+   "port": 0,
+   "button": "B",
+   "pressed": false
+  },
+  {
+   "frame": 4112,
+   "port": 0,
+   "button": "LEFT",
+   "pressed": true
+  },
+  {
+   "frame": 4114,
+   "port": 0,
+   "button": "B",
+   "pressed": true
+  },
+  {
+   "frame": 4114,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": false
+  },
+  {
+   "frame": 4117,
+   "port": 0,
+   "button": "B",
+   "pressed": false
+  },
+  {
+   "frame": 4127,
+   "port": 0,
+   "button": "LEFT",
+   "pressed": false
+  },
+  {
+   "frame": 4136,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": true
+  },
+  {
+   "frame": 4184,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": true
+  },
+  {
+   "frame": 4193,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": false
+  },
+  {
+   "frame": 4210,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": false
+  },
+  {
+   "frame": 4232,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": true
+  },
+  {
+   "frame": 4238,
+   "port": 0,
+   "button": "A",
+   "pressed": true
+  },
+  {
+   "frame": 4241,
+   "port": 0,
+   "button": "A",
+   "pressed": false
+  },
+  {
+   "frame": 4244,
+   "port": 0,
+   "button": "B",
+   "pressed": true
+  },
+  {
+   "frame": 4247,
+   "port": 0,
+   "button": "B",
+   "pressed": false
+  },
+  {
+   "frame": 4258,
+   "port": 0,
+   "button": "B",
+   "pressed": true
+  },
+  {
+   "frame": 4261,
+   "port": 0,
+   "button": "B",
+   "pressed": false
+  },
+  {
+   "frame": 4271,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": false
+  },
+  {
+   "frame": 4282,
+   "port": 0,
+   "button": "B",
+   "pressed": true
+  },
+  {
+   "frame": 4285,
+   "port": 0,
+   "button": "B",
+   "pressed": false
+  },
+  {
+   "frame": 4328,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": true
+  },
+  {
+   "frame": 4352,
+   "port": 0,
+   "button": "DOWN",
+   "pressed": true
+  },
+  {
+   "frame": 4353,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": false
+  },
+  {
+   "frame": 4354,
+   "port": 0,
+   "button": "B",
+   "pressed": true
+  },
+  {
+   "frame": 4357,
+   "port": 0,
+   "button": "B",
+   "pressed": false
+  },
+  {
+   "frame": 4364,
+   "port": 0,
+   "button": "DOWN",
+   "pressed": false
+  },
+  {
+   "frame": 4376,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": true
+  },
+  {
+   "frame": 4397,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": false
+  },
+  {
+   "frame": 4400,
+   "port": 0,
+   "button": "LEFT",
+   "pressed": true
+  },
+  {
+   "frame": 4406,
+   "port": 0,
+   "button": "A",
+   "pressed": true
+  },
+  {
+   "frame": 4409,
+   "port": 0,
+   "button": "A",
+   "pressed": false
+  },
+  {
+   "frame": 4412,
+   "port": 0,
+   "button": "B",
+   "pressed": true
+  },
+  {
+   "frame": 4415,
+   "port": 0,
+   "button": "B",
+   "pressed": false
+  },
+  {
+   "frame": 4419,
+   "port": 0,
+   "button": "LEFT",
+   "pressed": false
+  },
+  {
+   "frame": 4426,
+   "port": 0,
+   "button": "B",
+   "pressed": true
+  },
+  {
+   "frame": 4429,
+   "port": 0,
+   "button": "B",
+   "pressed": false
+  },
+  {
+   "frame": 4472,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": true
+  },
+  {
+   "frame": 4494,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": false
+  },
+  {
+   "frame": 4568,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": true
+  },
+  {
+   "frame": 4570,
+   "port": 0,
+   "button": "B",
+   "pressed": true
+  },
+  {
+   "frame": 4573,
+   "port": 0,
+   "button": "B",
+   "pressed": false
+  },
+  {
+   "frame": 4578,
+   "port": 0,
+   "button": "START",
+   "pressed": true
+  },
+  {
+   "frame": 4581,
+   "port": 0,
+   "button": "START",
+   "pressed": false
+  },
+  {
+   "frame": 4608,
+   "port": 0,
+   "button": "START",
+   "pressed": true
+  },
+  {
+   "frame": 4611,
+   "port": 0,
+   "button": "START",
+   "pressed": false
+  },
+  {
+   "frame": 4616,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": true
+  },
+  {
+   "frame": 4618,
+   "port": 0,
+   "button": "B",
+   "pressed": true
+  },
+  {
+   "frame": 4621,
+   "port": 0,
+   "button": "B",
+   "pressed": false
+  },
+  {
+   "frame": 4624,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": false
+  },
+  {
+   "frame": 4643,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": false
+  },
+  {
+   "frame": 4664,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": true
+  },
+  {
+   "frame": 4688,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": true
+  },
+  {
+   "frame": 4704,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": false
+  },
+  {
+   "frame": 4712,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": true
+  },
+  {
+   "frame": 4728,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": false
+  },
+  {
+   "frame": 4736,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": true
+  },
+  {
+   "frame": 4738,
+   "port": 0,
+   "button": "B",
+   "pressed": true
+  },
+  {
+   "frame": 4741,
+   "port": 0,
+   "button": "B",
+   "pressed": false
+  },
+  {
+   "frame": 4742,
+   "port": 0,
+   "button": "A",
+   "pressed": true
+  },
+  {
+   "frame": 4743,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": false
+  },
+  {
+   "frame": 4745,
+   "port": 0,
+   "button": "A",
+   "pressed": false
+  },
+  {
+   "frame": 4748,
+   "port": 0,
+   "button": "B",
+   "pressed": true
+  },
+  {
+   "frame": 4751,
+   "port": 0,
+   "button": "B",
+   "pressed": false
+  },
+  {
+   "frame": 4760,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": true
+  },
+  {
+   "frame": 4766,
+   "port": 0,
+   "button": "A",
+   "pressed": true
+  },
+  {
+   "frame": 4769,
+   "port": 0,
+   "button": "A",
+   "pressed": false
+  },
+  {
+   "frame": 4772,
+   "port": 0,
+   "button": "B",
+   "pressed": true
+  },
+  {
+   "frame": 4774,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": false
+  },
+  {
+   "frame": 4775,
+   "port": 0,
+   "button": "B",
+   "pressed": false
+  },
+  {
+   "frame": 4784,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": true
+  },
+  {
+   "frame": 4808,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": false
+  },
+  {
+   "frame": 4823,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": false
+  },
+  {
+   "frame": 4832,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": true
+  },
+  {
+   "frame": 4856,
+   "port": 0,
+   "button": "UP",
+   "pressed": true
+  },
+  {
+   "frame": 4866,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": false
+  },
+  {
+   "frame": 4869,
+   "port": 0,
+   "button": "UP",
+   "pressed": false
+  },
+  {
+   "frame": 4880,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": true
+  },
+  {
+   "frame": 4906,
+   "port": 0,
+   "button": "B",
+   "pressed": true
+  },
+  {
+   "frame": 4909,
+   "port": 0,
+   "button": "B",
+   "pressed": false
+  },
+  {
+   "frame": 4933,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": false
+  },
+  {
+   "frame": 4952,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": true
+  },
+  {
+   "frame": 4986,
+   "port": 0,
+   "button": "START",
+   "pressed": true
+  },
+  {
+   "frame": 4988,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": false
+  },
+  {
+   "frame": 4989,
+   "port": 0,
+   "button": "START",
+   "pressed": false
+  },
+  {
+   "frame": 5016,
+   "port": 0,
+   "button": "START",
+   "pressed": true
+  },
+  {
+   "frame": 5019,
+   "port": 0,
+   "button": "START",
+   "pressed": false
+  },
+  {
+   "frame": 5024,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": true
+  },
+  {
+   "frame": 5071,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": false
+  },
+  {
+   "frame": 5096,
+   "port": 0,
+   "button": "DOWN",
+   "pressed": true
+  },
+  {
+   "frame": 5111,
+   "port": 0,
+   "button": "DOWN",
+   "pressed": false
+  },
+  {
+   "frame": 5120,
+   "port": 0,
+   "button": "UP",
+   "pressed": true
+  },
+  {
+   "frame": 5130,
+   "port": 0,
+   "button": "UP",
+   "pressed": false
+  },
+  {
+   "frame": 5146,
+   "port": 0,
+   "button": "B",
+   "pressed": true
+  },
+  {
+   "frame": 5149,
+   "port": 0,
+   "button": "B",
+   "pressed": false
+  },
+  {
+   "frame": 5170,
+   "port": 0,
+   "button": "B",
+   "pressed": true
+  },
+  {
+   "frame": 5173,
+   "port": 0,
+   "button": "B",
+   "pressed": false
+  },
+  {
+   "frame": 5266,
+   "port": 0,
+   "button": "B",
+   "pressed": true
+  },
+  {
+   "frame": 5269,
+   "port": 0,
+   "button": "B",
+   "pressed": false
+  },
+  {
+   "frame": 5270,
+   "port": 0,
+   "button": "A",
+   "pressed": true
+  },
+  {
+   "frame": 5273,
+   "port": 0,
+   "button": "A",
+   "pressed": false
+  },
+  {
+   "frame": 5276,
+   "port": 0,
+   "button": "B",
+   "pressed": true
+  },
+  {
+   "frame": 5279,
+   "port": 0,
+   "button": "B",
+   "pressed": false
+  },
+  {
+   "frame": 5288,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": true
+  },
+  {
+   "frame": 5290,
+   "port": 0,
+   "button": "B",
+   "pressed": true
+  },
+  {
+   "frame": 5293,
+   "port": 0,
+   "button": "B",
+   "pressed": false
+  },
+  {
+   "frame": 5309,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": false
+  },
+  {
+   "frame": 5314,
+   "port": 0,
+   "button": "B",
+   "pressed": true
+  },
+  {
+   "frame": 5317,
+   "port": 0,
+   "button": "B",
+   "pressed": false
+  },
+  {
+   "frame": 5336,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": true
+  },
+  {
+   "frame": 5338,
+   "port": 0,
+   "button": "B",
+   "pressed": true
+  },
+  {
+   "frame": 5341,
+   "port": 0,
+   "button": "B",
+   "pressed": false
+  },
+  {
+   "frame": 5360,
+   "port": 0,
+   "button": "UP",
+   "pressed": true
+  },
+  {
+   "frame": 5362,
+   "port": 0,
+   "button": "B",
+   "pressed": true
+  },
+  {
+   "frame": 5365,
+   "port": 0,
+   "button": "B",
+   "pressed": false
+  },
+  {
+   "frame": 5372,
+   "port": 0,
+   "button": "UP",
+   "pressed": false
+  },
+  {
+   "frame": 5383,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": false
+  },
+  {
+   "frame": 5390,
+   "port": 0,
+   "button": "A",
+   "pressed": true
+  },
+  {
+   "frame": 5393,
+   "port": 0,
+   "button": "A",
+   "pressed": false
+  },
+  {
+   "frame": 5396,
+   "port": 0,
+   "button": "B",
+   "pressed": true
+  },
+  {
+   "frame": 5399,
+   "port": 0,
+   "button": "B",
+   "pressed": false
+  },
+  {
+   "frame": 5408,
+   "port": 0,
+   "button": "LEFT",
+   "pressed": true
+  },
+  {
+   "frame": 5410,
+   "port": 0,
+   "button": "B",
+   "pressed": true
+  },
+  {
+   "frame": 5413,
+   "port": 0,
+   "button": "B",
+   "pressed": false
+  },
+  {
+   "frame": 5432,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": true
+  },
+  {
+   "frame": 5437,
+   "port": 0,
+   "button": "LEFT",
+   "pressed": false
+  },
+  {
+   "frame": 5458,
+   "port": 0,
+   "button": "B",
+   "pressed": true
+  },
+  {
+   "frame": 5461,
+   "port": 0,
+   "button": "B",
+   "pressed": false
+  },
+  {
+   "frame": 5468,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": false
+  },
+  {
+   "frame": 5554,
+   "port": 0,
+   "button": "B",
+   "pressed": true
+  },
+  {
+   "frame": 5557,
+   "port": 0,
+   "button": "B",
+   "pressed": false
+  },
+  {
+   "frame": 5576,
+   "port": 0,
+   "button": "DOWN",
+   "pressed": true
+  },
+  {
+   "frame": 5596,
+   "port": 0,
+   "button": "DOWN",
+   "pressed": false
+  },
+  {
+   "frame": 5650,
+   "port": 0,
+   "button": "B",
+   "pressed": true
+  },
+  {
+   "frame": 5653,
+   "port": 0,
+   "button": "B",
+   "pressed": false
+  },
+  {
+   "frame": 5720,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": true
+  },
+  {
+   "frame": 5722,
+   "port": 0,
+   "button": "B",
+   "pressed": true
+  },
+  {
+   "frame": 5725,
+   "port": 0,
+   "button": "B",
+   "pressed": false
+  },
+  {
+   "frame": 5742,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": false
+  },
+  {
+   "frame": 5744,
+   "port": 0,
+   "button": "DOWN",
+   "pressed": true
+  },
+  {
+   "frame": 5746,
+   "port": 0,
+   "button": "B",
+   "pressed": true
+  },
+  {
+   "frame": 5749,
+   "port": 0,
+   "button": "B",
+   "pressed": false
+  },
+  {
+   "frame": 5768,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": true
+  },
+  {
+   "frame": 5769,
+   "port": 0,
+   "button": "DOWN",
+   "pressed": false
+  },
+  {
+   "frame": 5801,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": false
+  },
+  {
+   "frame": 5840,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": true
+  },
+  {
+   "frame": 5842,
+   "port": 0,
+   "button": "B",
+   "pressed": true
+  },
+  {
+   "frame": 5845,
+   "port": 0,
+   "button": "B",
+   "pressed": false
+  },
+  {
+   "frame": 5864,
+   "port": 0,
+   "button": "DOWN",
+   "pressed": true
+  },
+  {
+   "frame": 5869,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": false
+  },
+  {
+   "frame": 5880,
+   "port": 0,
+   "button": "DOWN",
+   "pressed": false
+  },
+  {
+   "frame": 5888,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": true
+  },
+  {
+   "frame": 5920,
+   "port": 0,
+   "button": "Y",
+   "pressed": true
+  },
+  {
+   "frame": 5923,
+   "port": 0,
+   "button": "Y",
+   "pressed": false
+  },
+  {
+   "frame": 5942,
+   "port": 0,
+   "button": "A",
+   "pressed": true
+  },
+  {
+   "frame": 5944,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": false
+  },
+  {
+   "frame": 5945,
+   "port": 0,
+   "button": "A",
+   "pressed": false
+  },
+  {
+   "frame": 5948,
+   "port": 0,
+   "button": "B",
+   "pressed": true
+  },
+  {
+   "frame": 5951,
+   "port": 0,
+   "button": "B",
+   "pressed": false
+  },
+  {
+   "frame": 5960,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": true
+  },
+  {
+   "frame": 5962,
+   "port": 0,
+   "button": "B",
+   "pressed": true
+  },
+  {
+   "frame": 5965,
+   "port": 0,
+   "button": "B",
+   "pressed": false
+  },
+  {
+   "frame": 5984,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": true
+  },
+  {
+   "frame": 5986,
+   "port": 0,
+   "button": "B",
+   "pressed": true
+  },
+  {
+   "frame": 5989,
+   "port": 0,
+   "button": "B",
+   "pressed": false
+  },
+  {
+   "frame": 6018,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": false
+  },
+  {
+   "frame": 6041,
+   "port": 0,
+   "button": "RIGHT",
+   "pressed": false
+  }
+ ]
+}
